@@ -1,0 +1,9 @@
+C:/Users/Siansha Bhushan/Documents/SEM 6/HP/mempool/build_cuda/CMakeFiles/mempool_core.dir
+C:/Users/Siansha Bhushan/Documents/SEM 6/HP/mempool/build_cuda/CMakeFiles/mempool.dir
+C:/Users/Siansha Bhushan/Documents/SEM 6/HP/mempool/build_cuda/CMakeFiles/test_transaction.dir
+C:/Users/Siansha Bhushan/Documents/SEM 6/HP/mempool/build_cuda/CMakeFiles/test_mempool.dir
+C:/Users/Siansha Bhushan/Documents/SEM 6/HP/mempool/build_cuda/CMakeFiles/test_validation.dir
+C:/Users/Siansha Bhushan/Documents/SEM 6/HP/mempool/build_cuda/CMakeFiles/benchmark.dir
+C:/Users/Siansha Bhushan/Documents/SEM 6/HP/mempool/build_cuda/CMakeFiles/RUN_TESTS.dir
+C:/Users/Siansha Bhushan/Documents/SEM 6/HP/mempool/build_cuda/CMakeFiles/ALL_BUILD.dir
+C:/Users/Siansha Bhushan/Documents/SEM 6/HP/mempool/build_cuda/CMakeFiles/ZERO_CHECK.dir

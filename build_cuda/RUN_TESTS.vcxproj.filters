@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Siansha Bhushan\Documents\SEM 6\HP\mempool\build_cuda\CMakeFiles\020a4038c5601f1517548de48ae627e2\RUN_TESTS_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{09DD7FAB-E51A-3F87-94D5-C17E2FA3F86C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

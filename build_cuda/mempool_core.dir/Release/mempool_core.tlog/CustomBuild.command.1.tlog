@@ -1,0 +1,10 @@
+^C:\USERS\SIANSHA BHUSHAN\DOCUMENTS\SEM 6\HP\MEMPOOL\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Siansha Bhushan/Documents/SEM 6/HP/mempool" "-BC:/Users/Siansha Bhushan/Documents/SEM 6/HP/mempool/build_cuda" --check-stamp-file "C:/Users/Siansha Bhushan/Documents/SEM 6/HP/mempool/build_cuda/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
